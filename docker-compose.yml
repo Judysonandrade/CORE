@@ -1,0 +1,12 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: mysql-biomedica
+    restart: always
+    environment:
+      MYSQL_DATABASE: ej_biomedica
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: ej_admin
+      MYSQL_PASSWORD: core2024
+    ports:
+      - "3307:3306"
